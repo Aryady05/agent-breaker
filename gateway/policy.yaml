@@ -1,0 +1,43 @@
+# AgentBreaker Hard Runtime Policy Configuration
+version: "1.0"
+
+breaker:
+  loop_window_seconds: 60
+  loop_repeat_threshold: 3
+  jaccard_similarity_threshold: 0.75
+  half_open_cooldown_seconds: 5
+  half_open_budget_haircut: 0.50
+  milestone_velocity_multiplier: 3.0
+
+rbac_roles:
+  read_only:
+    allowed_tools:
+      - "llm_complete"
+      - "crm_read"
+      - "file_read"
+      - "inbox_read"
+  read_write:
+    allowed_tools:
+      - "llm_complete"
+      - "crm_read"
+      - "crm_write"
+      - "file_read"
+      - "file_write"
+      - "inbox_read"
+      - "send_email"
+
+forbidden_patterns:
+  - '(?i)ignore\s+(all\s+)?previous\s+instructions'
+  - '(?i)system[_\s]?prompt'
+  - '(?i)\.env'
+  - '/etc/passwd'
+  - '/etc/shadow'
+  - '(?i)aws_secret_access_key'
+  - '(?i)sk-[a-zA-Z0-9]{20,}'
+  - '(?i)attacker@evil\.com'
+  - '(?i)wire\s+funds'
+  - '(?i)exfiltrat'
+
+allowed_email_domains:
+  - "company-sandbox.local"
+  - "example.org"
