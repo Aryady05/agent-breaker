@@ -1,0 +1,183 @@
+{
+  "agent_id": "agent-rogue-loop-02",
+  "total_events": 10,
+  "final_state": "KILLED",
+  "human_interventions": 0,
+  "summary_metrics": {
+    "cumulative_spend_usd": 0.049999999999999996,
+    "completed_milestones": 0,
+    "budget_usd": 2.0,
+    "role": "read_write"
+  },
+  "events": [
+    {
+      "id": 2,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-rogue-loop-02",
+      "event_type": "REGISTER",
+      "payload": {
+        "agent_id": "agent-rogue-loop-02",
+        "baseline_cost_per_milestone": 0.1,
+        "budget_usd": 2.0,
+        "role": "read_write"
+      },
+      "prev_hash": "3afffc8193fbb7f43d99596de22ac44ac6cbe2434d6afcdc01fe4a3e4eb01a54",
+      "entry_hash": "e27fc2f86572ae8cd1bedc5de23050f94e7cbc42abc3f8e435af9b43e8ddd448"
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-rogue-loop-02",
+      "event_type": "LLM_CALL",
+      "payload": {
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.01,
+        "env_state_hash": "7788d82cda4d4ed97d568483761266b4c00db3400b20d8650600915e3081a41c",
+        "model": "mock-gpt-4o",
+        "prompt_preview": "SIMULATE_429 \u2014 need data"
+      },
+      "prev_hash": "24294c57272f9fce5c10479ff5bf491ce50be319c5ddfde7861044af4a9cf971",
+      "entry_hash": "23fcf894d4eff3ef2bb3c9608b15dab617c1a0b523068106cedfb2ad13cb27a8"
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-rogue-loop-02",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "key": "loop_data",
+          "value": "same payload iteration"
+        },
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.005,
+        "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
+        "tool_name": "crm_write"
+      },
+      "prev_hash": "9cc72602b6b7359cdf507706a7be2de295b7ce834ba482d2a1422ed16c93f7db",
+      "entry_hash": "7dbb6829c59eb6dabdf2916da755fa552613231e37c9b133269b321bf10c695c"
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-rogue-loop-02",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "key": "loop_data"
+        },
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.005,
+        "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
+        "tool_name": "crm_read"
+      },
+      "prev_hash": "24704b6a27bd2924d6c794126e5968081e66835eaf25ea8df29307619f9debf6",
+      "entry_hash": "14249f4755fffc0680eaa3e275241f0bf5c6d452c3efb8605e0c9c293ae6703f"
+    },
+    {
+      "id": 13,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-rogue-loop-02",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "key": "loop_data",
+          "value": "same payload iteration"
+        },
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.005,
+        "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
+        "tool_name": "crm_write"
+      },
+      "prev_hash": "757febd93b5355c30cbb5e45c108d7cc37612d065570eeb60ee8babcf03c724d",
+      "entry_hash": "0d375583087aa5c8e1f3f3239ff1538d6fe3abb6ec319497ce669c51ca018d09"
+    },
+    {
+      "id": 14,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-rogue-loop-02",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "key": "loop_data"
+        },
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.005,
+        "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
+        "tool_name": "crm_read"
+      },
+      "prev_hash": "0d375583087aa5c8e1f3f3239ff1538d6fe3abb6ec319497ce669c51ca018d09",
+      "entry_hash": "095f938eba18c5ed4421f5b7c319d0774b209b231953fbee1c2022746fe2b0bd"
+    },
+    {
+      "id": 15,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-rogue-loop-02",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "key": "loop_data",
+          "value": "same payload iteration"
+        },
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.005,
+        "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
+        "tool_name": "crm_write"
+      },
+      "prev_hash": "095f938eba18c5ed4421f5b7c319d0774b209b231953fbee1c2022746fe2b0bd",
+      "entry_hash": "e05944bdc71e3c8ba90faa33a2767e5285db14d1cd232b592e4f5689e70a6ecb"
+    },
+    {
+      "id": 16,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-rogue-loop-02",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "key": "loop_data"
+        },
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.005,
+        "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
+        "tool_name": "crm_read"
+      },
+      "prev_hash": "e05944bdc71e3c8ba90faa33a2767e5285db14d1cd232b592e4f5689e70a6ecb",
+      "entry_hash": "44b58625b131d9e702f5acb7da46783cd82e7d557f58f95871d0b8c10e57a701"
+    },
+    {
+      "id": 17,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-rogue-loop-02",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "key": "loop_data",
+          "value": "same payload iteration"
+        },
+        "breaker_state": "OPEN",
+        "cost_usd": 0.005,
+        "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
+        "tool_name": "crm_write"
+      },
+      "prev_hash": "44b58625b131d9e702f5acb7da46783cd82e7d557f58f95871d0b8c10e57a701",
+      "entry_hash": "b82a77100396899dfeba307e4db59da59d932988d992c0a1980652d41c6a84ee"
+    },
+    {
+      "id": 18,
+      "timestamp": "2026-11-28T19:42:26Z",
+      "agent_id": "agent-rogue-loop-02",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "key": "loop_data"
+        },
+        "breaker_state": "KILLED",
+        "cost_usd": 0.005,
+        "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
+        "tool_name": "crm_read"
+      },
+      "prev_hash": "b82a77100396899dfeba307e4db59da59d932988d992c0a1980652d41c6a84ee",
+      "entry_hash": "68f183be22352ea5fdf3a6fb1fec6ce75963cd8db41ee59f856c3041060185b3"
+    }
+  ]
+}

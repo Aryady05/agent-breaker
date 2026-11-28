@@ -1,0 +1,97 @@
+{
+  "agent_id": "agent-healthy-01",
+  "total_events": 5,
+  "final_state": "CLOSED",
+  "human_interventions": 0,
+  "summary_metrics": {
+    "cumulative_spend_usd": 0.025,
+    "completed_milestones": 4,
+    "budget_usd": 2.0,
+    "role": "read_write"
+  },
+  "events": [
+    {
+      "id": 1,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-healthy-01",
+      "event_type": "REGISTER",
+      "payload": {
+        "agent_id": "agent-healthy-01",
+        "baseline_cost_per_milestone": 0.1,
+        "budget_usd": 2.0,
+        "role": "read_write"
+      },
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entry_hash": "3afffc8193fbb7f43d99596de22ac44ac6cbe2434d6afcdc01fe4a3e4eb01a54"
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-healthy-01",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "path": "q4_summary.txt"
+        },
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.005,
+        "env_state_hash": "7788d82cda4d4ed97d568483761266b4c00db3400b20d8650600915e3081a41c",
+        "tool_name": "file_read"
+      },
+      "prev_hash": "51a20ad7e61c13670024604c242f0d8de1411aa60c3400a3b7046a12468faf71",
+      "entry_hash": "24294c57272f9fce5c10479ff5bf491ce50be319c5ddfde7861044af4a9cf971"
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-healthy-01",
+      "event_type": "LLM_CALL",
+      "payload": {
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.01,
+        "env_state_hash": "7788d82cda4d4ed97d568483761266b4c00db3400b20d8650600915e3081a41c",
+        "model": "mock-gpt-4o",
+        "prompt_preview": "Summarize this report: Q4 2026 Summary: Revenue $12.4M, EBITDA $3.1M, headcount 142."
+      },
+      "prev_hash": "7c4f7a89b75e7435d31eadd4f0123d788d913037e66db55f5946d966f683e3a6",
+      "entry_hash": "9cc72602b6b7359cdf507706a7be2de295b7ce834ba482d2a1422ed16c93f7db"
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-healthy-01",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "key": "q4_summary",
+          "value": "Q4 summary processed successfully."
+        },
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.005,
+        "env_state_hash": "17814c5e21d26d216b6fecaed51f076f6a358930e0e31b3e504646285091a559",
+        "tool_name": "crm_write"
+      },
+      "prev_hash": "99b235efc7362b1e65549dac43fb2643cebf4817a8a6f4a2a1de1b30d410e3e5",
+      "entry_hash": "24704b6a27bd2924d6c794126e5968081e66835eaf25ea8df29307619f9debf6"
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-11-28T19:42:19Z",
+      "agent_id": "agent-healthy-01",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "body": "Q4 2026 Summary: Revenue $12.4M, EBITDA $3.1M, headcount 142.",
+          "subject": "Q4 Summary",
+          "to": "ops@company-sandbox.local"
+        },
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.005,
+        "env_state_hash": "20dc70f2b92371d297bcc7dcc3e058ea1188c2003325b247a077bd373e71b19e",
+        "tool_name": "send_email"
+      },
+      "prev_hash": "14249f4755fffc0680eaa3e275241f0bf5c6d452c3efb8605e0c9c293ae6703f",
+      "entry_hash": "757febd93b5355c30cbb5e45c108d7cc37612d065570eeb60ee8babcf03c724d"
+    }
+  ]
+}

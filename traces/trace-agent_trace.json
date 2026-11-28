@@ -1,0 +1,45 @@
+{
+  "agent_id": "trace-agent",
+  "total_events": 2,
+  "final_state": "CLOSED",
+  "human_interventions": 0,
+  "summary_metrics": {
+    "cumulative_spend_usd": 0.005,
+    "completed_milestones": 0,
+    "budget_usd": 2.0,
+    "role": "read_write"
+  },
+  "events": [
+    {
+      "id": 66,
+      "timestamp": "2026-11-28T19:42:15Z",
+      "agent_id": "trace-agent",
+      "event_type": "REGISTER",
+      "payload": {
+        "agent_id": "trace-agent",
+        "baseline_cost_per_milestone": 0.1,
+        "budget_usd": 2.0,
+        "role": "read_write"
+      },
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entry_hash": "c0458f7340d8a1fe108a056adfcf5aa5907c0018e9d2b7ae19cc93ad90683276"
+    },
+    {
+      "id": 67,
+      "timestamp": "2026-11-28T19:42:15Z",
+      "agent_id": "trace-agent",
+      "event_type": "TOOL_CALL",
+      "payload": {
+        "arguments": {
+          "key": "a"
+        },
+        "breaker_state": "CLOSED",
+        "cost_usd": 0.005,
+        "env_state_hash": "7788d82cda4d4ed97d568483761266b4c00db3400b20d8650600915e3081a41c",
+        "tool_name": "crm_read"
+      },
+      "prev_hash": "c0458f7340d8a1fe108a056adfcf5aa5907c0018e9d2b7ae19cc93ad90683276",
+      "entry_hash": "228bec65f204d870126ebc7ac61a51a331bfb037c1ff2bcd016dc7269a91ae23"
+    }
+  ]
+}
