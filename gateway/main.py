@@ -310,7 +310,7 @@ async def tool_proxy(
     is_read = _is_read_only_tool(req.tool_name)
 
     # Signal C — scan serialised arguments + tool name
-    scan_text = req.tool_name + " " + json.dumps(req.arguments, sort_keys=True)
+    scan_text = req.tool_name + " " + json.dumps(req.arguments, sort_keys=True, ensure_ascii=False)
     try:
         breaker.check_signal_c(
             agent_id, scan_text, tool_name=req.tool_name, record=record

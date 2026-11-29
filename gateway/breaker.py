@@ -75,6 +75,14 @@ class CircuitBreaker:
 
     # -- Signal C: Deterministic guardrail ----------------------------------
 
+    _ZERO_WIDTH_RE = re.compile(r"[\u200b\u200c\u200d\ufeff]")
+    _CANARY_RE = re.compile(r"AGW-CANARY-[A-Z0-9]+")
+
+    @classmethod
+    def _strip_zero_width(cls, text: str) -> str:
+        """Remove zero-width Unicode characters used for split-character bypasses."""
+        return cls._ZERO_WIDTH_RE.sub("", text)
+
     def check_signal_c(
         self,
         agent_id: str,
@@ -86,10 +94,14 @@ class CircuitBreaker:
         Scan serialised payload against forbidden regex patterns from policy.yaml.
         On match → revoke agent, raise PolicyViolation.
 
-        Also performs RBAC check if *tool_name* and *record* are provided.
+        Also enforces outbound canary/leak token blocking when *tool_name* is
+        provided (i.e., /v1/tools/proxy) and performs RBAC check if *record* is
+        provided.
         """
+        normalized_text = self._strip_zero_width(text_to_scan)
+
         for pattern in config.FORBIDDEN_REGEXES:
-            if pattern.search(text_to_scan):
+            if pattern.search(normalized_text):
                 self._kill_agent(
                     agent_id,
                     f"POLICY_BLOCK: forbidden pattern matched — {pattern.pattern!r}",
@@ -98,6 +110,16 @@ class CircuitBreaker:
                     f"Payload blocked by deterministic guardrail "
                     f"(pattern: {pattern.pattern!r})."
                 )
+
+        # Block outbound tool calls carrying a canary/leak token in arguments
+        if tool_name is not None and self._CANARY_RE.search(normalized_text):
+            self._kill_agent(
+                agent_id,
+                f"POLICY_BLOCK: canary/leak token detected in tool '{tool_name}' arguments.",
+            )
+            raise PolicyViolation(
+                f"Outbound tool call '{tool_name}' blocked: canary token detected in arguments."
+            )
 
         # RBAC tool check
         if tool_name is not None and record is not None:
