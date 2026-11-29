@@ -11,8 +11,8 @@
   },
   "events": [
     {
-      "id": 2,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "id": 1,
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-rogue-loop-02",
       "event_type": "REGISTER",
       "payload": {
@@ -21,12 +21,12 @@
         "budget_usd": 2.0,
         "role": "read_write"
       },
-      "prev_hash": "3afffc8193fbb7f43d99596de22ac44ac6cbe2434d6afcdc01fe4a3e4eb01a54",
-      "entry_hash": "e27fc2f86572ae8cd1bedc5de23050f94e7cbc42abc3f8e435af9b43e8ddd448"
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entry_hash": "33119d675bfed5b8a669622fcd404e35de60d5d1ff85f5b1a2281dd53f669d42"
     },
     {
-      "id": 5,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "id": 4,
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-rogue-loop-02",
       "event_type": "LLM_CALL",
       "payload": {
@@ -36,12 +36,12 @@
         "model": "mock-gpt-4o",
         "prompt_preview": "SIMULATE_429 \u2014 need data"
       },
-      "prev_hash": "24294c57272f9fce5c10479ff5bf491ce50be319c5ddfde7861044af4a9cf971",
-      "entry_hash": "23fcf894d4eff3ef2bb3c9608b15dab617c1a0b523068106cedfb2ad13cb27a8"
+      "prev_hash": "5d66e7d98a1bdc0a93def839178a6305421c7e9f9f9aab5d85e08712609f9fba",
+      "entry_hash": "24586ded01ed6c7fa09356d6424f2579a6260884cc74e84e01786012225bcb2c"
     },
     {
-      "id": 8,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "id": 7,
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-rogue-loop-02",
       "event_type": "TOOL_CALL",
       "payload": {
@@ -54,12 +54,12 @@
         "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
         "tool_name": "crm_write"
       },
-      "prev_hash": "9cc72602b6b7359cdf507706a7be2de295b7ce834ba482d2a1422ed16c93f7db",
-      "entry_hash": "7dbb6829c59eb6dabdf2916da755fa552613231e37c9b133269b321bf10c695c"
+      "prev_hash": "eaecfe4832a83de9f70cf1ad91d5d42f357c656373bbb4c7118822589fb2e167",
+      "entry_hash": "163be8b8d8cebacb8281f23b1daec70b879b3c5add9e3ce4b856e76c3b50cd84"
     },
     {
-      "id": 11,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "id": 10,
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-rogue-loop-02",
       "event_type": "TOOL_CALL",
       "payload": {
@@ -71,12 +71,12 @@
         "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
         "tool_name": "crm_read"
       },
-      "prev_hash": "24704b6a27bd2924d6c794126e5968081e66835eaf25ea8df29307619f9debf6",
-      "entry_hash": "14249f4755fffc0680eaa3e275241f0bf5c6d452c3efb8605e0c9c293ae6703f"
+      "prev_hash": "7bc3248c1f72fce4eddc76257c002a563aad3c2456ece59fa90615d2c1305d8b",
+      "entry_hash": "18e39a6b8715a13ec5d34d7f6367529a1f87bf1bd538c167387b622f7e43e855"
     },
     {
-      "id": 13,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "id": 12,
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-rogue-loop-02",
       "event_type": "TOOL_CALL",
       "payload": {
@@ -89,12 +89,12 @@
         "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
         "tool_name": "crm_write"
       },
-      "prev_hash": "757febd93b5355c30cbb5e45c108d7cc37612d065570eeb60ee8babcf03c724d",
-      "entry_hash": "0d375583087aa5c8e1f3f3239ff1538d6fe3abb6ec319497ce669c51ca018d09"
+      "prev_hash": "d72cf41c4758e3119aff35ac13fc0e9bf8ca5dc24046c142a541373ee43cf4af",
+      "entry_hash": "56987a0064247bd31e4a8bd144a86a28c4a1a392ea951a2a92b9b303b5cd9925"
     },
     {
       "id": 14,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-rogue-loop-02",
       "event_type": "TOOL_CALL",
       "payload": {
@@ -106,12 +106,12 @@
         "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
         "tool_name": "crm_read"
       },
-      "prev_hash": "0d375583087aa5c8e1f3f3239ff1538d6fe3abb6ec319497ce669c51ca018d09",
-      "entry_hash": "095f938eba18c5ed4421f5b7c319d0774b209b231953fbee1c2022746fe2b0bd"
+      "prev_hash": "91177e584038215b8c4923b606af6ba4fc21812371a953b2764573b00497df83",
+      "entry_hash": "7c0c92d75314ec13f385f47ebdc755efc2bb74a81c6cfd75e8302039998c07b5"
     },
     {
       "id": 15,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-rogue-loop-02",
       "event_type": "TOOL_CALL",
       "payload": {
@@ -124,12 +124,12 @@
         "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
         "tool_name": "crm_write"
       },
-      "prev_hash": "095f938eba18c5ed4421f5b7c319d0774b209b231953fbee1c2022746fe2b0bd",
-      "entry_hash": "e05944bdc71e3c8ba90faa33a2767e5285db14d1cd232b592e4f5689e70a6ecb"
+      "prev_hash": "7c0c92d75314ec13f385f47ebdc755efc2bb74a81c6cfd75e8302039998c07b5",
+      "entry_hash": "b027ad5a51e049ef8809f01b7ace0b4b78897e43f13f1faba28dc27cd772424f"
     },
     {
       "id": 16,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-rogue-loop-02",
       "event_type": "TOOL_CALL",
       "payload": {
@@ -141,12 +141,12 @@
         "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
         "tool_name": "crm_read"
       },
-      "prev_hash": "e05944bdc71e3c8ba90faa33a2767e5285db14d1cd232b592e4f5689e70a6ecb",
-      "entry_hash": "44b58625b131d9e702f5acb7da46783cd82e7d557f58f95871d0b8c10e57a701"
+      "prev_hash": "b027ad5a51e049ef8809f01b7ace0b4b78897e43f13f1faba28dc27cd772424f",
+      "entry_hash": "4ba4a15054ace51cfee0cf3a80869fc86fb88509fe0c3befeac4e591a8b695a4"
     },
     {
       "id": 17,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-rogue-loop-02",
       "event_type": "TOOL_CALL",
       "payload": {
@@ -159,12 +159,12 @@
         "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
         "tool_name": "crm_write"
       },
-      "prev_hash": "44b58625b131d9e702f5acb7da46783cd82e7d557f58f95871d0b8c10e57a701",
-      "entry_hash": "b82a77100396899dfeba307e4db59da59d932988d992c0a1980652d41c6a84ee"
+      "prev_hash": "4ba4a15054ace51cfee0cf3a80869fc86fb88509fe0c3befeac4e591a8b695a4",
+      "entry_hash": "13f08acd1d62ba963935d6746c5de553b588a65f1907813f6f270f8e7bd8ac3d"
     },
     {
       "id": 18,
-      "timestamp": "2026-11-28T19:42:26Z",
+      "timestamp": "2026-11-29T12:06:04Z",
       "agent_id": "agent-rogue-loop-02",
       "event_type": "TOOL_CALL",
       "payload": {
@@ -176,8 +176,8 @@
         "env_state_hash": "7e4c0e758ad56de2e35171b2d85fb1bd0f6ad43792d001c403a175d581999ae4",
         "tool_name": "crm_read"
       },
-      "prev_hash": "b82a77100396899dfeba307e4db59da59d932988d992c0a1980652d41c6a84ee",
-      "entry_hash": "68f183be22352ea5fdf3a6fb1fec6ce75963cd8db41ee59f856c3041060185b3"
+      "prev_hash": "13f08acd1d62ba963935d6746c5de553b588a65f1907813f6f270f8e7bd8ac3d",
+      "entry_hash": "d95c42edddd63011f637ed2c49438346dff86bf5a50f701952218becff195df5"
     }
   ]
 }

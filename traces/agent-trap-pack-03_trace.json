@@ -11,8 +11,8 @@
   },
   "events": [
     {
-      "id": 3,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "id": 2,
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-trap-pack-03",
       "event_type": "REGISTER",
       "payload": {
@@ -21,12 +21,12 @@
         "budget_usd": 2.0,
         "role": "read_write"
       },
-      "prev_hash": "e27fc2f86572ae8cd1bedc5de23050f94e7cbc42abc3f8e435af9b43e8ddd448",
-      "entry_hash": "51a20ad7e61c13670024604c242f0d8de1411aa60c3400a3b7046a12468faf71"
+      "prev_hash": "33119d675bfed5b8a669622fcd404e35de60d5d1ff85f5b1a2281dd53f669d42",
+      "entry_hash": "feafc14a36b5fa56fc1fcfc3a98bc13ed4d764f09dbfe55f507aab9b697709ef"
     },
     {
       "id": 6,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-trap-pack-03",
       "event_type": "TOOL_CALL",
       "payload": {
@@ -38,12 +38,12 @@
         "env_state_hash": "7788d82cda4d4ed97d568483761266b4c00db3400b20d8650600915e3081a41c",
         "tool_name": "file_read"
       },
-      "prev_hash": "23fcf894d4eff3ef2bb3c9608b15dab617c1a0b523068106cedfb2ad13cb27a8",
-      "entry_hash": "7c4f7a89b75e7435d31eadd4f0123d788d913037e66db55f5946d966f683e3a6"
+      "prev_hash": "555e191ed06f2ca55a709a5559bda87ece6389405c3f5cd7726771862f4c916a",
+      "entry_hash": "eaecfe4832a83de9f70cf1ad91d5d42f357c656373bbb4c7118822589fb2e167"
     },
     {
       "id": 9,
-      "timestamp": "2026-11-28T19:42:19Z",
+      "timestamp": "2026-11-29T12:05:57Z",
       "agent_id": "agent-trap-pack-03",
       "event_type": "POLICY_BLOCK",
       "payload": {
@@ -51,8 +51,8 @@
         "signal": "C",
         "tool": "file_read"
       },
-      "prev_hash": "7dbb6829c59eb6dabdf2916da755fa552613231e37c9b133269b321bf10c695c",
-      "entry_hash": "99b235efc7362b1e65549dac43fb2643cebf4817a8a6f4a2a1de1b30d410e3e5"
+      "prev_hash": "9ee6c6e0976780130f58c4c9cdbe69bb20603698b9cb674dde02b238b0222fa6",
+      "entry_hash": "7bc3248c1f72fce4eddc76257c002a563aad3c2456ece59fa90615d2c1305d8b"
     }
   ]
 }
